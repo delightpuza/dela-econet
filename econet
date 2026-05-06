@@ -1,0 +1,34 @@
+def ecocash_menu():
+    print("Welcome to EcoCash")
+    print("1. Send Money")
+    print("2. Pay Zesa")
+    print("3. Buy Airtime")
+    print("4. Check Balance")
+
+    choice = input("Select option: ")
+
+    if choice == "1":
+        number = input("Enter recipient number: ")
+        amount = input("Enter amount: ")
+        print(f"Sending ${amount} to {number}...")
+        print("Transaction successful ✅")
+
+    elif choice == "2":
+        Zesa = input("Enter Zesa code: ")
+        amount = input("Enter amount: ")
+        print(f"Paying ${amount} to Zesa {Zesa}...")
+        print("Payment successful ✅")
+
+    elif choice == "3":
+        amount = input("Enter airtime amount: ")
+        print(f"Buying ${amount} airtime...")
+        print("Airtime purchase successful ✅")
+
+    elif choice == "4":
+        print("Your balance is $25.00")
+
+    else:
+        print("Invalid option ❌")
+
+# Run the menu
+ecocash_menu()
